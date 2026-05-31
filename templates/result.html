@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">🚗 CarPredict AI</div>
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/predict_page">Predict</a></li>
+        <li><a href="/about">About</a></li>
+    </ul>
+</nav>
+
+<div class="result-box">
+
+    <h1>Prediction Complete</h1>
+
+    <h2>Estimated Car Price</h2>
+
+    <h1 class="price">
+        $ {{ prediction }}
+    </h1>
+
+    <a href="/predict_page">
+        <button>Predict Another Car</button>
+    </a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,196 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0f172a,#1e3a8a);
+    min-height:100vh;
+    color:white;
+}
+
+/* Navigation */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+/* Home Page */
+
+.hero{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    height:85vh;
+    padding:20px;
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:30px;
+    color:#dbeafe;
+}
+
+/* Buttons */
+
+button{
+    background:#38bdf8;
+    color:white;
+    border:none;
+    padding:14px 30px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:18px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#0ea5e9;
+    transform:scale(1.05);
+}
+
+/* Predict Form */
+
+.form-container{
+    width:500px;
+    margin:50px auto;
+    background:white;
+    color:black;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0px 10px 25px rgba(0,0,0,0.3);
+}
+
+.form-container h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#1e3a8a;
+}
+
+input,
+select{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+/* Result Page */
+
+.result-box{
+    width:600px;
+    margin:100px auto;
+    background:white;
+    color:black;
+    padding:40px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:0px 10px 25px rgba(0,0,0,0.3);
+}
+
+.result-box h1{
+    color:#1e3a8a;
+    margin-bottom:20px;
+}
+
+.price{
+    font-size:60px;
+    color:#16a34a;
+    margin:20px 0;
+}
+
+/* About Page */
+
+.about{
+    width:800px;
+    margin:60px auto;
+    background:white;
+    color:black;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0px 10px 25px rgba(0,0,0,0.3);
+}
+
+.about h1{
+    color:#1e3a8a;
+    margin-bottom:20px;
+}
+
+.about p{
+    font-size:18px;
+    margin-bottom:15px;
+    line-height:1.6;
+}
+
+.about ul{
+    margin-left:20px;
+}
+
+.about li{
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* Mobile Responsive */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .form-container,
+    .result-box,
+    .about{
+        width:90%;
+    }
+}

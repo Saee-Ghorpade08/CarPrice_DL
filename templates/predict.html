@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Predict Price</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="form-container">
+
+<h1>Predict Car Price</h1>
+
+<form action="/predict" method="POST">
+
+<select name="fueltype">
+    <option>gas</option>
+    <option>diesel</option>
+</select>
+
+<select name="aspiration">
+    <option>std</option>
+    <option>turbo</option>
+</select>
+
+<input
+type="number"
+name="horsepower"
+placeholder="Horsepower"
+required>
+
+<input
+type="number"
+name="enginesize"
+placeholder="Engine Size"
+required>
+
+<input
+type="number"
+name="citympg"
+placeholder="City MPG"
+required>
+
+<button type="submit">
+Predict Price
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
